@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Online Compiler",
+  "description": "An online compiler platform powered by Gemini that supports C#, C++, and Python. Users can write, run code, and see the output in a clean, responsive interface.",
+  "requestFramePermissions": []
+}
