@@ -47,7 +47,7 @@ GEMINI_API_KEY=your_api_key_here
 npm run dev
 ```
 
-Open: `http://localhost:3000`
+Open: `http://localhost:3000` (configured in `vite.config.ts`)
 
 ## Available Scripts
 
