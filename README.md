@@ -39,7 +39,7 @@ Create a `.env` file in the project root:
 GEMINI_API_KEY=your_api_key_here
 ```
 
-> The app reads `GEMINI_API_KEY` from Vite config and injects it for runtime use.
+> This repo intentionally uses `GEMINI_API_KEY` (without `VITE_`) and maps it in `vite.config.ts` for runtime use.
 
 ### 3) Run locally
 
@@ -47,7 +47,7 @@ GEMINI_API_KEY=your_api_key_here
 npm run dev
 ```
 
-Open: `http://localhost:3000` (configured in `vite.config.ts`)
+Open the URL shown in your terminal after startup (this repo is configured for port `3000` in `vite.config.ts`).
 
 ## Available Scripts
 
